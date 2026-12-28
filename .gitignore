@@ -1,0 +1,22 @@
+# Python & virtual environments
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local standalone tools (e.g. tectonic binary)
+.tools/
+
+# Processed & cached weather/MDP datasets (reproducible via src.preprocess / src.root_zone / src.mdp_dataset)
+data/
+
+# Keep only paper/main.pdf tracked on GitHub; keep all other local drafts/presentations local
+paper/*
+!paper/main.pdf
+
+# OS / IDE clutter
+.DS_Store
+Thumbs.db
+*.tmp
+~$*

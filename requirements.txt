@@ -1,0 +1,11 @@
+numpy>=1.26
+pandas>=2.2
+scipy>=1.13
+scikit-learn>=1.6
+lightgbm>=4.3
+torch>=2.3
+d3rlpy>=2.7
+pyarrow>=16.0
+PyYAML>=6.0
+matplotlib>=3.9
+requests>=2.31
